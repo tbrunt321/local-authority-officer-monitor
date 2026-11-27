@@ -1,11 +1,11 @@
 {
-  "generated_at": "2026-11-20T16:30:29+00:00",
+  "generated_at": "2026-11-27T17:44:14+00:00",
   "monitor_version": "v6",
   "councils_searched": 10,
   "results": [
     {
       "council": "Adur District Council",
-      "checked_at": "2026-11-20T16:29:09+00:00",
+      "checked_at": "2026-11-27T17:42:51+00:00",
       "roles": {
         "Chief Executive": {
           "name": "is made up of",
@@ -37,7 +37,7 @@
     },
     {
       "council": "Amber Valley Borough Council",
-      "checked_at": "2026-11-20T16:29:16+00:00",
+      "checked_at": "2026-11-27T17:42:58+00:00",
       "roles": {
         "Chief Executive": {
           "name": null,
@@ -66,7 +66,7 @@
     },
     {
       "council": "Arun District Council",
-      "checked_at": "2026-11-20T16:29:24+00:00",
+      "checked_at": "2026-11-27T17:43:07+00:00",
       "roles": {
         "Chief Executive": {
           "name": "Dawn Hudd",
@@ -96,7 +96,7 @@
     },
     {
       "council": "Ashfield District Council",
-      "checked_at": "2026-11-20T16:29:30+00:00",
+      "checked_at": "2026-11-27T17:43:13+00:00",
       "roles": {
         "Chief Executive": {
           "name": "Theresa Hodgkinson",
@@ -131,7 +131,7 @@
     },
     {
       "council": "Ashford Borough Council",
-      "checked_at": "2026-11-20T16:29:38+00:00",
+      "checked_at": "2026-11-27T17:43:22+00:00",
       "roles": {
         "Chief Executive": {
           "name": null,
@@ -161,7 +161,7 @@
     },
     {
       "council": "Babergh District Council",
-      "checked_at": "2026-11-20T16:29:44+00:00",
+      "checked_at": "2026-11-27T17:43:29+00:00",
       "roles": {
         "Chief Executive": {
           "name": "Arthur Charvonia",
@@ -191,7 +191,7 @@
     },
     {
       "council": "Barnsley Borough Council",
-      "checked_at": "2026-11-20T16:29:53+00:00",
+      "checked_at": "2026-11-27T17:43:38+00:00",
       "roles": {
         "Chief Executive": {
           "name": null,
@@ -227,7 +227,7 @@
     },
     {
       "council": "Basildon Borough Council",
-      "checked_at": "2026-11-20T16:30:09+00:00",
+      "checked_at": "2026-11-27T17:43:55+00:00",
       "roles": {
         "Chief Executive": {
           "name": null,
@@ -256,7 +256,7 @@
     },
     {
       "council": "London Borough of Barking and Dagenham",
-      "checked_at": "2026-11-20T16:30:18+00:00",
+      "checked_at": "2026-11-27T17:44:04+00:00",
       "roles": {
         "Chief Executive": {
           "name": null,
@@ -285,7 +285,7 @@
     },
     {
       "council": "London Borough of Barnet",
-      "checked_at": "2026-11-20T16:30:29+00:00",
+      "checked_at": "2026-11-27T17:44:14+00:00",
       "roles": {
         "Chief Executive": {
           "name": null,
