@@ -38,6 +38,15 @@
       "current_officer": "Norman OBE",
       "status": "Confirmed change - review effective date",
       "source": "https://www.barnsley.gov.uk/services/council-and-democracy/council-structure-and-leadership-team/"
+    },
+    {
+      "detected_at": "2026-12-04T16:32:10+00:00",
+      "council": "Barnsley Borough Council",
+      "role": "Monitoring Officer",
+      "previous_officer": "Core Services Andrew Perriman",
+      "current_officer": "Core Services Stella Bacon",
+      "status": "Confirmed change - review effective date",
+      "source": "https://www.barnsley.gov.uk/services/council-and-democracy/council-structure-and-leadership-team/"
     }
   ]
 }
