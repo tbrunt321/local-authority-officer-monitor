@@ -1,10 +1,10 @@
 {
-  "generated_at": "2026-12-18T14:31:05+00:00",
+  "generated_at": "2026-12-25T15:22:34+00:00",
   "monitor_version": "v6",
   "councils": [
     {
       "council": "Adur District Council",
-      "checked_at": "2026-12-18T14:30:04+00:00",
+      "checked_at": "2026-12-25T15:19:22+00:00",
       "roles": {
         "Chief Executive": {
           "name": "is made up of",
@@ -36,7 +36,7 @@
     },
     {
       "council": "Amber Valley Borough Council",
-      "checked_at": "2026-12-18T14:30:10+00:00",
+      "checked_at": "2026-12-25T15:20:55+00:00",
       "roles": {
         "Chief Executive": {
           "name": null,
@@ -61,11 +61,16 @@
         "https://www.ambervalley.gov.uk/contact-us/key-manager-contacts/",
         "https://www.ambervalley.gov.uk/"
       ],
-      "errors": []
+      "errors": [
+        {
+          "url": "https://www.ambervalley.gov.uk/contact-us/key-manager-contacts/",
+          "error": "HTTPSConnectionPool(host='www.ambervalley.gov.uk', port=443): Max retries exceeded with url: /contact-us/key-manager-contacts/ (Caused by ConnectTimeoutError(<HTTPSConnection(host='www.ambervalley.gov.uk', port=443) at 0x7f98a3459850>, 'Connection to www.ambervalley.gov.uk timed out. (connect timeout=25)'))"
+        }
+      ]
     },
     {
       "council": "Arun District Council",
-      "checked_at": "2026-12-18T14:30:16+00:00",
+      "checked_at": "2026-12-25T15:21:22+00:00",
       "roles": {
         "Chief Executive": {
           "name": "Dawn Hudd",
@@ -91,16 +96,11 @@
         "https://www.arun.gov.uk/our-management-teams",
         "https://www.arun.gov.uk/constitution"
       ],
-      "errors": [
-        {
-          "url": "https://www.arun.gov.uk/constitution",
-          "error": "403 Client Error: Forbidden for url: https://democracy.arun.gov.uk/ieListDocuments.aspx?CId=314&MId=2241"
-        }
-      ]
+      "errors": []
     },
     {
       "council": "Ashfield District Council",
-      "checked_at": "2026-12-18T14:30:21+00:00",
+      "checked_at": "2026-12-25T15:21:28+00:00",
       "roles": {
         "Chief Executive": {
           "name": "Theresa Hodgkinson",
@@ -135,7 +135,7 @@
     },
     {
       "council": "Ashford Borough Council",
-      "checked_at": "2026-12-18T14:30:29+00:00",
+      "checked_at": "2026-12-25T15:21:35+00:00",
       "roles": {
         "Chief Executive": {
           "name": null,
@@ -165,7 +165,7 @@
     },
     {
       "council": "Babergh District Council",
-      "checked_at": "2026-12-18T14:30:34+00:00",
+      "checked_at": "2026-12-25T15:21:41+00:00",
       "roles": {
         "Chief Executive": {
           "name": "Arthur Charvonia",
@@ -195,7 +195,7 @@
     },
     {
       "council": "Barnsley Borough Council",
-      "checked_at": "2026-12-18T14:30:44+00:00",
+      "checked_at": "2026-12-25T15:21:51+00:00",
       "roles": {
         "Chief Executive": {
           "name": null,
@@ -208,7 +208,7 @@
           "source": "https://www.barnsley.gov.uk/services/council-and-democracy/council-structure-and-leadership-team/",
           "confidence": "High",
           "status": "Confirmed",
-          "evidence": "Council structure and leadership team\nSkip to content\nMenu\nSearch\nBSL\nTranslate\nAlerts\nImportant alerts\nChristmas opening hours\nDisruptions to bin collections\nProblems with some of our online forms for Council Tax, benefits and business rates\nRoadworks and closures\nPublic notices\nSearch\nSearch\nMy account\nMy account\nSign in to My Bentax account\nSign in to other accounts\nServices\nChristmas opening hours\nYou are here:\nHome\nServices\nCouncil and democracy\nCouncil structure and leadership team\nGo back"
+          "evidence": "Council structure and leadership team\nSkip to content\nMenu\nSearch\nBSL\nTranslate\nAlerts\nImportant alerts\nChristmas opening hours\nDisruptions to bin collections\nAccess to Worsbrough household waste recycling centre due to roadworks\nRoadworks and closures\nPublic notices\nSearch\nSearch\nMy account\nMy account\nSign in to My Bentax account\nSign in to other accounts\nServices\nChristmas opening hours\nYou are here:\nHome\nServices\nCouncil and democracy\nCouncil structure and leadership team\nGo back\nBack to Coun"
         },
         "Section 151 Officer": {
           "name": null,
@@ -231,7 +231,7 @@
     },
     {
       "council": "Basildon Borough Council",
-      "checked_at": "2026-12-18T14:30:52+00:00",
+      "checked_at": "2026-12-25T15:22:10+00:00",
       "roles": {
         "Chief Executive": {
           "name": null,
@@ -256,30 +256,17 @@
         "https://www3.basildon.gov.uk/jobs/jd/Whistleblowing%20Procedure.pdf",
         "https://www.basildon.gov.uk/"
       ],
-      "errors": [
-        {
-          "url": "https://www3.basildon.gov.uk/jobs/jd/Whistleblowing%20Procedure.pdf",
-          "error": "523 Server Error: <none> for url: https://www3.basildon.gov.uk/jobs/jd/Whistleblowing%20Procedure.pdf"
-        },
-        {
-          "url": "https://www.basildon.gov.uk/",
-          "error": "403 Client Error: Forbidden for url: https://www.basildon.gov.uk/"
-        }
-      ]
+      "errors": []
     },
     {
       "council": "London Borough of Barking and Dagenham",
-      "checked_at": "2026-12-18T14:31:01+00:00",
+      "checked_at": "2026-12-25T15:22:24+00:00",
       "roles": {
         "Chief Executive": {
           "name": null,
           "source": null,
-          "confidence": "Conflicting evidence",
-          "status": "Potential change",
-          "candidates": [
-            "Direct Reports",
-            "Direct Reports Name Email"
-          ]
+          "confidence": "Not verified",
+          "status": "Not verified"
         },
         "Monitoring Officer": {
           "name": null,
@@ -302,7 +289,7 @@
     },
     {
       "council": "London Borough of Barnet",
-      "checked_at": "2026-12-18T14:31:05+00:00",
+      "checked_at": "2026-12-25T15:22:34+00:00",
       "roles": {
         "Chief Executive": {
           "name": null,
@@ -327,12 +314,7 @@
         "https://www.barnet.gov.uk/your-council/barnet-council-management-structure",
         "https://barnet.moderngov.co.uk/documents/s86906/Article%2007%20-%20Officers.pdf"
       ],
-      "errors": [
-        {
-          "url": "https://barnet.moderngov.co.uk/documents/s86906/Article%2007%20-%20Officers.pdf",
-          "error": "403 Client Error: Forbidden for url: https://barnet.moderngov.co.uk/documents/s86906/Article%2007%20-%20Officers.pdf"
-        }
-      ]
+      "errors": []
     }
   ]
 }
